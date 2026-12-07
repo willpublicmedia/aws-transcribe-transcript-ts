@@ -7,7 +7,7 @@
     "build:cjs": "tsc -p tsconfig.cjs.json && npm run fixup",
     "build:mjs": "tsc -p tsconfig.mjs.json && npm run fixup",
     "clean": "rm -rf ./dist/",
-    "fixup": "./fixup.sh",
+    "fixup": "cd package-scripts && fixup.sh",
     "test": "jest"
   },
   "main": "./dist/cjs/index.js",
